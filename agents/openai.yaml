@@ -1,0 +1,7 @@
+interface:
+  display_name: "One-Shot Positioning"
+  short_description: "Turn messy work into a sharp narrative"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#B45309"
+  default_prompt: "Use $one-shot-positioning to turn my messy work into a 10-second version, 30-second version, proof stack, hard-part answer, and what not to lead with."
