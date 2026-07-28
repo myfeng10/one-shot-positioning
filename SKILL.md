@@ -89,7 +89,7 @@ Return this structure:
 
 ```text
 10-second version:
-[one sentence]
+[one sentence that starts with the post-demo failure or hard constraint, then names what was built]
 
 30-second version:
 [3-5 sentences]
@@ -123,15 +123,19 @@ If the person needs copy for a specific surface, add only the relevant variant:
 - Resume: 1 bullet using action, constraint, proof.
 - Outreach: 1 sentence bridge.
 
+Do not add any surface variant unless the user explicitly names that surface. A target audience such as "hiring manager" changes the language of the core stack; it does not authorize extra resume, GitHub, LinkedIn, site, and outreach copy.
+
 ## Rules
 
 - Be decisive. Choose the strongest frame.
+- In the 10-second version, lead with the hard part before the artifact. Do not open with `I built` when the evidence contains a concrete post-demo failure.
 - Use plain language before jargon.
 - Avoid flattering adjectives unless evidence supports them.
 - Do not overfit to tools, libraries, or buzzwords.
 - Do not make the person sound more senior than the proof supports.
 - If the evidence is weak, say what proof is missing and produce the best honest version.
 - If the work is private, abstract the claim without leaking details.
+- Do not describe a mechanism as `decision-preserving`, `validated`, or outcome-improving unless the supplied evidence directly tests that claim. Name only the state elements and validation level the user actually provided.
 
 ## Good Patterns
 
@@ -164,3 +168,5 @@ End with:
 Memorize this:
 [the one sentence to keep]
 ```
+
+Keep the memorization line under 25 words. Preserve the hard part and the artifact; remove mechanism details already explained above.

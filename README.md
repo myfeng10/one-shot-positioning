@@ -35,6 +35,8 @@ Do not lead with the category.
 
 Lead with the hard part you touched, then prove it.
 
+The 10-second version now starts with the post-demo failure or constraint before naming the artifact. Surface-specific variants are returned only when explicitly requested, and the final memorization line stays under 25 words.
+
 ## Output Shape
 
 The skill returns:
@@ -51,3 +53,12 @@ The skill returns:
 ## Origin
 
 This skill is adapted from SmartPeoplePrep's one-shot language system: a way to turn raw project work into short, evidence-backed explanations for people who decide quickly.
+
+## Actual before / after
+
+The same context-continuity project description was run in isolated Codex sessions and judged blindly.
+
+- Before: `9/10` — opened with the solution and added unrequested Resume, GitHub, and Outreach variants.
+- After: `10/10` — led with the long-session reliability failure, kept the evidence boundary, returned only the requested stack, and ended with a short line to memorize.
+
+See the [public evaluation note](https://github.com/myfeng10/myfeng10/blob/main/skills-evaluation.md#full-scorecard) for the frozen-suite method and full scorecard.
